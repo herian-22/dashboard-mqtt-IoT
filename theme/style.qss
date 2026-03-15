@@ -1,0 +1,84 @@
+/* Global Antigravity Stylesheet */
+
+QWidget {
+    background-color: #0b0f1a;
+    color: #eaf6ff;
+    font-family: 'Segoe UI', 'Roboto', 'Inter', sans-serif;
+    font-size: 14px;
+}
+
+QMainWindow {
+    background-color: #0b0f1a;
+}
+
+QFrame#Sidebar {
+    background-color: #070812;
+    border-right: 1px solid #1b2130;
+}
+
+QFrame#Card {
+    background-color: #131422;
+    border-radius: 12px;
+    border: 1px solid #1b2130;
+}
+
+QFrame#Card:hover {
+    border: 1px solid #00ffd5;
+}
+
+QPushButton#SidebarNav {
+    background-color: transparent;
+    color: #9aa6b2;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
+
+QPushButton#SidebarNav:hover {
+    background-color: #1b2130;
+    color: #eaf6ff;
+}
+
+QPushButton#SidebarNav:checked {
+    background-color: #1b2130;
+    color: #00ffd5;
+    border-left: 3px solid #00ffd5;
+}
+
+QLabel#HeroValue {
+    font-size: 32px;
+    font-weight: bold;
+    color: #eaf6ff;
+}
+
+QLabel#MutedText {
+    color: #9aa6b2;
+}
+
+QLabel#StatusPill {
+    background-color: #1b2130;
+    border-radius: 10px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #00ffd5;
+    border: 1px solid #00ffd5;
+}
+
+QProgressBar {
+    background-color: #1b2130;
+    border-radius: 4px;
+    text-align: center;
+    height: 8px;
+}
+
+QProgressBar::chunk {
+    background-color: #66ccff;
+    border-radius: 4px;
+}
+
+QStackedWidget {
+    background-color: transparent;
+}
